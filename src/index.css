@@ -1,0 +1,29 @@
+/* Tailwind base, components, utilities already included */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+  display: inline-block;
+  animation: marquee 15s linear infinite;
+}
+
+/* Loader / Spinner */
+.loader {
+  border-width: 4px;
+  border-top-color: transparent;
+  border-radius: 9999px;
+  width: 3rem;
+  height: 3rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
